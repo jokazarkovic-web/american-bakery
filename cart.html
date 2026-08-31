@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>American Bakery | Cart</title>
+
+<link
+    rel="icon"
+    type="image/jpeg"
+    href="images/logo.jpg"
+>
+
+<link
+    rel="stylesheet"
+    href="css/style.css"
+>
+
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+    <a
+        href="index.html"
+        class="logo"
+    >
+        AMERICAN BAKERY
+    </a>
+
+
+    <nav>
+
+        <a href="index.html">
+            HOME
+        </a>
+
+        <a href="menu.html">
+            MENU
+        </a>
+
+        <a href="about.html">
+            ABOUT
+        </a>
+
+        <a href="contact.html">
+            CONTACT
+        </a>
+
+    </nav>
+
+
+    <div class="header-actions">
+
+        <a
+            href="favorites.html"
+            class="favorite-link"
+        >
+            ♡ FAVORITES
+
+            <span
+                class="favorite-count"
+                id="favoriteCount"
+            >
+                0
+            </span>
+        </a>
+
+
+        <a
+            href="cart.html"
+            class="cart-link active"
+        >
+            🛒 CART
+
+            <span
+                class="cart-count"
+                id="cartCount"
+            >
+                0
+            </span>
+        </a>
+
+    </div>
+
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open menu"
+    >
+        ☰
+    </button>
+
+</header>
+
+
+<!-- MOBILE MENU -->
+
+<div
+    class="mobile-panel"
+    id="mobilePanel"
+>
+
+    <a href="index.html">
+        HOME
+    </a>
+
+    <a href="menu.html">
+        MENU
+    </a>
+
+    <a href="about.html">
+        ABOUT
+    </a>
+
+    <a href="contact.html">
+        CONTACT
+    </a>
+
+
+    <div class="mobile-actions">
+
+        <a href="favorites.html">
+            ♡ FAVORITES
+
+            <span id="favoriteCount">
+                0
+            </span>
+        </a>
+
+
+        <a href="cart.html">
+            🛒 CART
+
+            <span id="cartCount">
+                0
+            </span>
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="cloud one"></div>
+    <div class="cloud two"></div>
+    <div class="cloud three"></div>
+
+
+    <div class="hero-content">
+
+        <span class="label">
+            FRESHLY BAKED · READY FOR YOU
+        </span>
+
+
+        <h1>
+            Your cart.
+        </h1>
+
+
+        <p>
+            Your favorite freshly baked treats
+            are waiting for you.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CART -->
+
+<section class="section">
+
+
+    <!-- FREE DELIVERY -->
+
+    <div class="delivery-box">
+
+        <p id="deliveryMessage">
+            Add $50.00 more for free delivery
+        </p>
+
+
+        <div class="progress">
+
+            <div
+                class="progress-bar"
+                id="deliveryProgress"
+            ></div>
+
+        </div>
+
+    </div>
+
+
+    <div class="cart-area">
+
+
+        <!-- LEFT -->
+
+        <div class="cart-box">
+
+            <div class="cart-title">
+
+                <h2>
+                    Your order
+                </h2>
+
+            </div>
+
+
+            <div id="cartItems"></div>
+
+
+            <!-- EMPTY CART -->
+
+            <div
+                class="empty-cart"
+                id="emptyCart"
+            >
+
+                <div class="empty-icon">
+                    🥐
+                </div>
+
+
+                <h2>
+                    Your cart is feeling
+                    a little empty.
+                </h2>
+
+
+                <p>
+                    Let's fix that with
+                    something freshly baked.
+                </p>
+
+
+                <a
+                    href="menu.html"
+                    class="btn btn-primary"
+                >
+                    EXPLORE MENU →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- SUMMARY -->
+
+        <div class="summary">
+
+            <h2>
+                Order summary
+            </h2>
+
+
+            <div class="summary-row">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <span id="subtotal">
+                    $0.00
+                </span>
+
+            </div>
+
+
+            <div class="summary-row">
+
+                <span>
+                    Tax
+                </span>
+
+                <span id="tax">
+                    $0.00
+                </span>
+
+            </div>
+
+
+            <!-- PROMO -->
+
+            <div class="promo">
+
+                <label>
+                    HAVE A PROMO CODE?
+                </label>
+
+
+                <div class="promo-row">
+
+                    <input
+                        type="text"
+                        id="promoInput"
+                        placeholder="Enter code"
+                    >
+
+
+                    <button
+                        type="button"
+                        onclick="applyPromo()"
+                    >
+                        APPLY
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PICKUP -->
+
+            <div class="cart-extra">
+
+                <label>
+                    PICKUP TIME
+                </label>
+
+
+                <select>
+
+                    <option>
+                        Today · 3:00 PM
+                    </option>
+
+                    <option>
+                        Today · 4:00 PM
+                    </option>
+
+                    <option>
+                        Today · 5:00 PM
+                    </option>
+
+                    <option>
+                        Today · 6:00 PM
+                    </option>
+
+                    <option>
+                        Tomorrow · 8:00 AM
+                    </option>
+
+                    <option>
+                        Tomorrow · 9:00 AM
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- NOTES -->
+
+            <div
+                class="cart-extra"
+                style="margin-top:16px;"
+            >
+
+                <label>
+                    ORDER NOTES
+                </label>
+
+
+                <textarea
+                    placeholder="Anything we should know?"
+                ></textarea>
+
+            </div>
+
+
+            <!-- TOTAL -->
+
+            <div class="summary-row summary-total">
+
+                <span>
+                    TOTAL
+                </span>
+
+                <span id="total">
+                    $0.00
+                </span>
+
+            </div>
+
+
+            <!-- CHECKOUT -->
+
+            <button
+                type="button"
+                class="checkout-btn"
+                onclick="checkout()"
+            >
+                CHECKOUT →
+            </button>
+
+
+            <div
+                class="success-message"
+                id="checkoutMessage"
+            >
+                ✨ Order received!
+                We'll start baking soon.
+            </div>
+
+
+            <!-- ORDER TRACKER -->
+
+            <div class="order-tracker">
+
+
+                <div class="track-step active">
+
+                    <div class="dot">
+                        1
+                    </div>
+
+                    RECEIVED
+
+                </div>
+
+
+                <div class="track-step">
+
+                    <div class="dot">
+                        2
+                    </div>
+
+                    BAKING
+
+                </div>
+
+
+                <div class="track-step">
+
+                    <div class="dot">
+                        3
+                    </div>
+
+                    READY
+
+                </div>
+
+
+                <div class="track-step">
+
+                    <div class="dot">
+                        4
+                    </div>
+
+                    PICKUP
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- YOU MAY ALSO LIKE -->
+
+<section class="section soft-section reveal">
+
+    <div class="section-title">
+
+        <span class="label">
+            ONE MORE TREAT?
+        </span>
+
+
+        <h2>
+            You may also like.
+        </h2>
+
+
+        <p>
+            A few little extras
+            before you check out.
+        </p>
+
+    </div>
+
+
+    <div class="product-grid">
+
+
+        <!-- COOKIE -->
+
+        <div class="product-card">
+
+            <button
+                class="wish-btn"
+                data-favorite="Chocolate Chip Cookie"
+                onclick="toggleFavorite('Chocolate Chip Cookie', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/chocolatechipcookie.jpg"
+                alt="Chocolate Chip Cookie"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Chocolate Chip Cookie
+                </h3>
+
+
+                <p>
+                    Soft, chocolatey
+                    and freshly baked.
+                </p>
+
+
+                <div class="microcopy">
+                    Perfect with coffee ☕
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $3.50
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Chocolate Chip Cookie',
+                            3.50,
+                            'images/chocolatechipcookie.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CROISSANTS -->
+
+        <div class="product-card">
+
+            <button
+                class="wish-btn"
+                data-favorite="Fresh Croissants"
+                onclick="toggleFavorite('Fresh Croissants', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/croissants.jpg"
+                alt="Fresh Croissants"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Fresh Croissants
+                </h3>
+
+
+                <p>
+                    Golden and beautifully flaky.
+                </p>
+
+
+                <div class="microcopy">
+                    Made this morning ♡
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $6.00
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Fresh Croissants',
+                            6,
+                            'images/croissants.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CINNAMON ROLL -->
+
+        <div class="product-card">
+
+            <button
+                class="wish-btn"
+                data-favorite="Cinnamon Roll"
+                onclick="toggleFavorite('Cinnamon Roll', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/cinnamonroll.jpg"
+                alt="Cinnamon Roll"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Cinnamon Roll
+                </h3>
+
+
+                <p>
+                    Warm cinnamon
+                    and sweet glaze.
+                </p>
+
+
+                <div class="microcopy">
+                    Best served warm
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $5.00
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Cinnamon Roll',
+                            5,
+                            'images/cinnamonroll.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- BENEFITS -->
+
+<section class="section reveal">
+
+    <div class="section-title">
+
+        <span class="label">
+            WHY AMERICAN BAKERY
+        </span>
+
+
+        <h2>
+            Made for sweet moments.
+        </h2>
+
+    </div>
+
+
+    <div class="benefit-grid">
+
+
+        <div class="benefit">
+
+            <div class="benefit-icon">
+                ✨
+            </div>
+
+
+            <strong>
+                Baked Fresh Daily
+            </strong>
+
+
+            <span>
+                Fresh from our ovens
+                every morning.
+            </span>
+
+        </div>
+
+
+        <div class="benefit">
+
+            <div class="benefit-icon">
+                ♡
+            </div>
+
+
+            <strong>
+                Made With Love
+            </strong>
+
+
+            <span>
+                Carefully made
+                with quality ingredients.
+            </span>
+
+        </div>
+
+
+        <div class="benefit">
+
+            <div class="benefit-icon">
+                ☕
+            </div>
+
+
+            <strong>
+                Perfect Pairings
+            </strong>
+
+
+            <span>
+                Pastries, cakes
+                and fresh coffee.
+            </span>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter reveal">
+
+    <span class="label">
+        STAY IN THE LOOP
+    </span>
+
+
+    <h2>
+        Something sweet is coming. 💌
+    </h2>
+
+
+    <p>
+        New pastries,
+        seasonal treats and bakery news —
+        straight to your inbox.
+    </p>
+
+
+    <form class="newsletter-form">
+
+        <input
+            type="email"
+            placeholder="Your email address"
+            required
+        >
+
+
+        <button type="submit">
+            SUBSCRIBE
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-logo">
+        AMERICAN BAKERY
+    </div>
+
+
+    <p>
+        BAKED FRESH WITH LOVE · EST. 2026
+    </p>
+
+</footer>
+
+
+<!-- FLOATING CART -->
+
+<a
+    class="sticky-cart"
+    href="cart.html"
+>
+    🛒
+
+    <span id="cartCount">
+        0
+    </span>
+</a>
+
+
+<!-- BACK TO TOP -->
+
+<button
+    class="back-top"
+    id="backTop"
+>
+    ↑
+</button>
+
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>

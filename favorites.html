@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>American Bakery | Favorites</title>
+
+<link
+    rel="icon"
+    type="image/jpeg"
+    href="images/logo.jpg"
+>
+
+<link
+    rel="stylesheet"
+    href="css/style.css"
+>
+
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+    <a
+        href="index.html"
+        class="logo"
+    >
+        AMERICAN BAKERY
+    </a>
+
+
+    <nav>
+
+        <a href="index.html">
+            HOME
+        </a>
+
+        <a href="menu.html">
+            MENU
+        </a>
+
+        <a href="about.html">
+            ABOUT
+        </a>
+
+        <a href="contact.html">
+            CONTACT
+        </a>
+
+    </nav>
+
+
+    <div class="header-actions">
+
+        <a
+            href="favorites.html"
+            class="favorite-link active"
+        >
+            ♡ FAVORITES
+
+            <span
+                class="favorite-count"
+                id="favoriteCount"
+            >
+                0
+            </span>
+        </a>
+
+
+        <a
+            href="cart.html"
+            class="cart-link"
+        >
+            🛒 CART
+
+            <span
+                class="cart-count"
+                id="cartCount"
+            >
+                0
+            </span>
+        </a>
+
+    </div>
+
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open menu"
+    >
+        ☰
+    </button>
+
+</header>
+
+
+<!-- MOBILE MENU -->
+
+<div
+    class="mobile-panel"
+    id="mobilePanel"
+>
+
+    <a href="index.html">
+        HOME
+    </a>
+
+    <a href="menu.html">
+        MENU
+    </a>
+
+    <a href="about.html">
+        ABOUT
+    </a>
+
+    <a href="contact.html">
+        CONTACT
+    </a>
+
+
+    <div class="mobile-actions">
+
+        <a href="favorites.html">
+            ♡ FAVORITES
+
+            <span id="favoriteCount">
+                0
+            </span>
+        </a>
+
+
+        <a href="cart.html">
+            🛒 CART
+
+            <span id="cartCount">
+                0
+            </span>
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="cloud one"></div>
+    <div class="cloud two"></div>
+    <div class="cloud three"></div>
+
+
+    <div class="hero-content">
+
+        <span class="label">
+            SAVED FOR LATER
+        </span>
+
+
+        <h1>
+            Your favorites.
+        </h1>
+
+
+        <p>
+            All the pastries, cakes
+            and little treats you've saved
+            in one sweet place.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FAVORITES -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <span class="label">
+            YOUR SWEET PICKS
+        </span>
+
+
+        <h2>
+            Saved with love ♡
+        </h2>
+
+
+        <p>
+            Everything you mark with a heart
+            will automatically appear here.
+        </p>
+
+    </div>
+
+
+    <div class="favorites-wrap">
+
+
+        <!-- CLEAR FAVORITES -->
+
+        <div class="favorites-toolbar">
+
+            <button
+                type="button"
+                class="clear-favorites"
+                onclick="clearFavorites()"
+            >
+                CLEAR FAVORITES
+            </button>
+
+        </div>
+
+
+        <!-- PRODUCTS ADDED BY JAVASCRIPT -->
+
+        <div
+            id="favoritesGrid"
+            class="product-grid"
+        ></div>
+
+
+        <!-- EMPTY FAVORITES -->
+
+        <div
+            class="favorites-empty"
+            id="favoritesEmpty"
+        >
+
+            <div class="heart">
+                ♡
+            </div>
+
+
+            <h2
+                style="
+                    font-family:Georgia,serif;
+                    font-weight:normal;
+                    margin-bottom:10px;
+                "
+            >
+                Nothing saved yet.
+            </h2>
+
+
+            <p
+                style="
+                    color:#76666d;
+                    margin-bottom:22px;
+                    line-height:1.7;
+                "
+            >
+                Tap the heart on a product
+                and it will appear here.
+            </p>
+
+
+            <a
+                href="menu.html"
+                class="btn btn-primary"
+            >
+                EXPLORE MENU →
+            </a>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- FAVORITES INFO -->
+
+<section class="section soft-section reveal">
+
+    <div class="section-title">
+
+        <span class="label">
+            KEEP YOUR FAVORITES CLOSE
+        </span>
+
+
+        <h2>
+            See something you love?
+        </h2>
+
+
+        <p>
+            Save it now and come back
+            whenever you're ready to order.
+        </p>
+
+    </div>
+
+
+    <div class="benefit-grid">
+
+
+        <div class="benefit">
+
+            <div class="benefit-icon">
+                ♡
+            </div>
+
+
+            <strong>
+                Save Favorites
+            </strong>
+
+
+            <span>
+                Tap the heart on any product
+                to save it here.
+            </span>
+
+        </div>
+
+
+        <div class="benefit">
+
+            <div class="benefit-icon">
+                🥐
+            </div>
+
+
+            <strong>
+                Find Them Fast
+            </strong>
+
+
+            <span>
+                Your saved treats stay together
+                in one place.
+            </span>
+
+        </div>
+
+
+        <div class="benefit">
+
+            <div class="benefit-icon">
+                🛒
+            </div>
+
+
+            <strong>
+                Add To Cart
+            </strong>
+
+
+            <span>
+                Add your favorites
+                directly to the cart.
+            </span>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter reveal">
+
+    <span class="label">
+        STAY IN THE LOOP
+    </span>
+
+
+    <h2>
+        Something sweet is coming. 💌
+    </h2>
+
+
+    <p>
+        New pastries,
+        seasonal treats and bakery news —
+        straight to your inbox.
+    </p>
+
+
+    <form class="newsletter-form">
+
+        <input
+            type="email"
+            placeholder="Your email address"
+            required
+        >
+
+
+        <button type="submit">
+            SUBSCRIBE
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-logo">
+        AMERICAN BAKERY
+    </div>
+
+
+    <p>
+        BAKED FRESH WITH LOVE · EST. 2026
+    </p>
+
+</footer>
+
+
+<!-- FLOATING CART -->
+
+<a
+    class="sticky-cart"
+    href="cart.html"
+>
+    🛒
+
+    <span id="cartCount">
+        0
+    </span>
+</a>
+
+
+<!-- BACK TO TOP -->
+
+<button
+    class="back-top"
+    id="backTop"
+>
+    ↑
+</button>
+
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>

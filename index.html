@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>American Bakery | Home</title>
+
+<link
+    rel="icon"
+    type="image/jpeg"
+    href="images/logo.jpg"
+>
+
+<link
+    rel="stylesheet"
+    href="css/style.css"
+>
+
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+    <a
+        href="index.html"
+        class="logo"
+    >
+        AMERICAN BAKERY
+    </a>
+
+
+    <nav>
+
+        <a
+            href="index.html"
+            class="active"
+        >
+            HOME
+        </a>
+
+        <a href="menu.html">
+            MENU
+        </a>
+
+        <a href="about.html">
+            ABOUT
+        </a>
+
+        <a href="contact.html">
+            CONTACT
+        </a>
+
+    </nav>
+
+
+    <div class="header-actions">
+
+        <a
+            href="favorites.html"
+            class="favorite-link"
+        >
+            ♡ FAVORITES
+
+            <span
+                class="favorite-count"
+                id="favoriteCount"
+            >
+                0
+            </span>
+        </a>
+
+
+        <a
+            href="cart.html"
+            class="cart-link"
+        >
+            🛒 CART
+
+            <span
+                class="cart-count"
+                id="cartCount"
+            >
+                0
+            </span>
+        </a>
+
+    </div>
+
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open menu"
+    >
+        ☰
+    </button>
+
+</header>
+
+
+<!-- MOBILE MENU -->
+
+<div
+    class="mobile-panel"
+    id="mobilePanel"
+>
+
+    <a href="index.html">
+        HOME
+    </a>
+
+    <a href="menu.html">
+        MENU
+    </a>
+
+    <a href="about.html">
+        ABOUT
+    </a>
+
+    <a href="contact.html">
+        CONTACT
+    </a>
+
+
+    <div class="mobile-actions">
+
+        <a href="favorites.html">
+            ♡ FAVORITES
+
+            <span id="favoriteCount">
+                0
+            </span>
+        </a>
+
+
+        <a href="cart.html">
+            🛒 CART
+
+            <span id="cartCount">
+                0
+            </span>
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="cloud one"></div>
+    <div class="cloud two"></div>
+    <div class="cloud three"></div>
+
+
+    <div class="hero-content">
+
+        <span class="label">
+            AMERICAN BAKERY · EST. 2026
+        </span>
+
+
+        <h1>
+            Made fresh.<br>
+            Made with love.
+        </h1>
+
+
+        <p>
+            Artisan breads, buttery pastries,
+            beautiful cakes and freshly brewed coffee —
+            made for slow mornings and sweet moments.
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a
+                href="menu.html"
+                class="btn btn-primary"
+            >
+                EXPLORE MENU →
+            </a>
+
+
+            <a
+                href="about.html"
+                class="btn btn-secondary"
+            >
+                OUR STORY
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BEST SELLERS -->
+
+<section class="section soft-section reveal">
+
+    <div class="section-title">
+
+        <span class="label">
+            OUR MOST LOVED
+        </span>
+
+
+        <h2>
+            Best Sellers ⭐
+        </h2>
+
+
+        <p>
+            Freshly baked favorites our customers
+            come back for again and again.
+        </p>
+
+    </div>
+
+
+    <div class="product-grid">
+
+
+        <!-- BUTTER CROISSANT -->
+
+        <div class="product-card">
+
+            <span class="badge">
+                Most Loved
+            </span>
+
+
+            <button
+                class="wish-btn"
+                data-favorite="Butter Croissant"
+                onclick="toggleFavorite('Butter Croissant', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/buttercroissant.jpg"
+                alt="Butter Croissant"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Butter Croissant
+                </h3>
+
+
+                <p>
+                    Golden, flaky and perfectly buttery.
+                </p>
+
+
+                <div class="microcopy">
+                    Perfect with coffee ☕
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $4.50
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Butter Croissant',
+                            4.50,
+                            'images/buttercroissant.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CINNAMON ROLL -->
+
+        <div class="product-card">
+
+            <span class="badge">
+                Customer Pick
+            </span>
+
+
+            <button
+                class="wish-btn"
+                data-favorite="Cinnamon Roll"
+                onclick="toggleFavorite('Cinnamon Roll', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/cinnamonroll.jpg"
+                alt="Cinnamon Roll"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Cinnamon Roll
+                </h3>
+
+
+                <p>
+                    Soft cinnamon dough
+                    with sweet glaze.
+                </p>
+
+
+                <div class="microcopy">
+                    Made this morning ♡
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $5.00
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Cinnamon Roll',
+                            5,
+                            'images/cinnamonroll.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- COOKIE -->
+
+        <div class="product-card">
+
+            <span class="badge">
+                Fresh Pick
+            </span>
+
+
+            <button
+                class="wish-btn"
+                data-favorite="Chocolate Chip Cookie"
+                onclick="toggleFavorite('Chocolate Chip Cookie', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/chocolatechipcookie.jpg"
+                alt="Chocolate Chip Cookie"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Chocolate Chip Cookie
+                </h3>
+
+
+                <p>
+                    Crispy edges, soft center
+                    and lots of chocolate.
+                </p>
+
+
+                <div class="microcopy">
+                    Only a few left ✨
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $3.50
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Chocolate Chip Cookie',
+                            3.50,
+                            'images/chocolatechipcookie.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- MADE BY HAND -->
+
+<section class="section reveal">
+
+    <div class="image-feature">
+
+
+        <img
+            src="images/baker.jpg"
+            alt="Baker preparing pastries"
+        >
+
+
+        <div class="feature-text">
+
+            <span class="label">
+                MADE BY HAND
+            </span>
+
+
+            <h2>
+                The little things matter.
+            </h2>
+
+
+            <p>
+                Every morning begins before the doors open.
+                Dough is mixed, pastries are shaped and
+                cakes are finished carefully by hand.
+            </p>
+
+
+            <p>
+                Beautiful food starts with patience,
+                good ingredients and a little love.
+            </p>
+
+
+            <a
+                href="about.html"
+                class="btn btn-primary"
+            >
+                BEHIND THE BAKERY →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COFFEE -->
+
+<section class="split-section reveal">
+
+    <div class="split-content">
+
+        <div class="split-text">
+
+            <span class="label">
+                YOUR PERFECT MORNING
+            </span>
+
+
+            <h2>
+                Coffee & something sweet.
+            </h2>
+
+
+            <p>
+                Freshly brewed coffee,
+                warm pastries and nowhere
+                you need to rush to.
+            </p>
+
+
+            <a
+                href="menu.html"
+                class="btn btn-primary"
+            >
+                SEE THE MENU →
+            </a>
+
+        </div>
+
+
+        <img
+            src="images/coffee.jpg"
+            alt="Fresh Coffee"
+        >
+
+    </div>
+
+</section>
+
+
+<!-- CUSTOM CAKE -->
+
+<section class="custom-cake reveal">
+
+    <img
+        src="images/customcake1.jpg"
+        alt="Custom Cake"
+    >
+
+
+    <div class="custom-cake-content">
+
+        <span class="label">
+            MAKE IT SPECIAL
+        </span>
+
+
+        <h2>
+            Celebrate something sweet. 🎂
+        </h2>
+
+
+        <p>
+            Birthdays, weddings, anniversaries
+            or just because —
+            we'll create something beautiful
+            especially for you.
+        </p>
+
+
+        <div class="cake-features">
+
+            <div class="cake-feature">
+                🎨
+                <span>
+                    Custom Design
+                </span>
+            </div>
+
+
+            <div class="cake-feature">
+                🍰
+                <span>
+                    Made Fresh
+                </span>
+            </div>
+
+
+            <div class="cake-feature">
+                ♡
+                <span>
+                    Made With Love
+                </span>
+            </div>
+
+        </div>
+
+
+        <a
+            href="contact.html#cakeFormSection"
+            class="btn btn-primary"
+        >
+            CREATE YOUR CAKE →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section class="section reveal">
+
+    <div class="section-title">
+
+        <span class="label">
+            A LITTLE LOOK INSIDE
+        </span>
+
+
+        <h2>
+            Life at American Bakery 📸
+        </h2>
+
+
+        <p>
+            Fresh mornings,
+            warm ovens and plenty
+            of sweet moments.
+        </p>
+
+    </div>
+
+
+    <div class="gallery">
+
+
+        <div class="gallery-item large">
+
+            <img
+                src="images/bakery 33.jpg"
+                alt="American Bakery"
+            >
+
+            <div class="gallery-overlay">
+                A slow morning at the bakery ♡
+            </div>
+
+        </div>
+
+
+        <div class="gallery-item">
+
+            <img
+                src="images/baker.jpg"
+                alt="Baker"
+            >
+
+            <div class="gallery-overlay">
+                Made by hand
+            </div>
+
+        </div>
+
+
+        <div class="gallery-item">
+
+            <img
+                src="images/croissants.jpg"
+                alt="Croissants"
+            >
+
+            <div class="gallery-overlay">
+                Fresh from the oven
+            </div>
+
+        </div>
+
+
+        <div class="gallery-item">
+
+            <img
+                src="images/bakery44.jpg"
+                alt="Bakery"
+            >
+
+            <div class="gallery-overlay">
+                Our little corner
+            </div>
+
+        </div>
+
+
+        <div class="gallery-item">
+
+            <img
+                src="images/bakeryinterior.jpg"
+                alt="Bakery Interior"
+            >
+
+            <div class="gallery-overlay">
+                Come in, stay awhile
+            </div>
+
+        </div>
+
+
+        <div class="gallery-item">
+
+            <img
+                src="images/coffee.jpg"
+                alt="Coffee"
+            >
+
+            <div class="gallery-overlay">
+                Coffee first ☕
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- REVIEWS -->
+
+<section class="section soft-section reveal">
+
+    <div class="section-title">
+
+        <span class="label">
+            SWEET WORDS
+        </span>
+
+
+        <h2>
+            Loved by our customers 💬
+        </h2>
+
+    </div>
+
+
+    <div class="reviews">
+
+
+        <div class="review">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+
+            <p>
+                “The croissants are absolutely incredible.
+                Flaky, buttery and always fresh.”
+            </p>
+
+
+            <strong>
+                — EMILY R.
+            </strong>
+
+        </div>
+
+
+        <div class="review">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+
+            <p>
+                “Beautiful bakery, amazing coffee
+                and such a cozy atmosphere.”
+            </p>
+
+
+            <strong>
+                — SOPHIA M.
+            </strong>
+
+        </div>
+
+
+        <div class="review">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+
+            <p>
+                “Our custom cake was beautiful
+                and tasted even better.”
+            </p>
+
+
+            <strong>
+                — OLIVIA K.
+            </strong>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- INGREDIENTS -->
+
+<section class="section reveal">
+
+    <div class="section-title">
+
+        <span class="label">
+            MEET THE INGREDIENTS
+        </span>
+
+
+        <h2>
+            Simple things, done beautifully.
+        </h2>
+
+    </div>
+
+
+    <div class="ingredient-grid">
+
+
+        <div class="ingredient-card">
+
+            <div class="ingredient-icon">
+                🌾
+            </div>
+
+
+            <h3>
+                Flour
+            </h3>
+
+
+            <p>
+                Chosen for structure,
+                flavor and a beautiful crumb.
+            </p>
+
+        </div>
+
+
+        <div class="ingredient-card">
+
+            <div class="ingredient-icon">
+                🧈
+            </div>
+
+
+            <h3>
+                Butter
+            </h3>
+
+
+            <p>
+                Rich butter for flaky layers
+                and deep flavor.
+            </p>
+
+        </div>
+
+
+        <div class="ingredient-card">
+
+            <div class="ingredient-icon">
+                🍫
+            </div>
+
+
+            <h3>
+                Chocolate
+            </h3>
+
+
+            <p>
+                Used generously,
+                because there is no other way.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter reveal">
+
+    <span class="label">
+        STAY IN THE LOOP
+    </span>
+
+
+    <h2>
+        Something sweet is coming. 💌
+    </h2>
+
+
+    <p>
+        New pastries,
+        seasonal treats and bakery news —
+        straight to your inbox.
+    </p>
+
+
+    <form class="newsletter-form">
+
+        <input
+            type="email"
+            placeholder="Your email address"
+            required
+        >
+
+
+        <button type="submit">
+            SUBSCRIBE
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-logo">
+        AMERICAN BAKERY
+    </div>
+
+
+    <p>
+        BAKED FRESH WITH LOVE · EST. 2026
+    </p>
+
+</footer>
+
+
+<!-- FLOATING CART -->
+
+<a
+    class="sticky-cart"
+    href="cart.html"
+>
+    🛒
+
+    <span id="cartCount">
+        0
+    </span>
+</a>
+
+
+<!-- BACK TO TOP -->
+
+<button
+    class="back-top"
+    id="backTop"
+>
+    ↑
+</button>
+
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>

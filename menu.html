@@ -1,0 +1,1586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>American Bakery | Menu</title>
+
+<link
+    rel="icon"
+    type="image/jpeg"
+    href="images/logo.jpg"
+>
+
+<link
+    rel="stylesheet"
+    href="css/style.css"
+>
+
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+    <a
+        href="index.html"
+        class="logo"
+    >
+        AMERICAN BAKERY
+    </a>
+
+
+    <nav>
+
+        <a href="index.html">
+            HOME
+        </a>
+
+        <a
+            href="menu.html"
+            class="active"
+        >
+            MENU
+        </a>
+
+        <a href="about.html">
+            ABOUT
+        </a>
+
+        <a href="contact.html">
+            CONTACT
+        </a>
+
+    </nav>
+
+
+    <div class="header-actions">
+
+        <a
+            href="favorites.html"
+            class="favorite-link"
+        >
+            ♡ FAVORITES
+
+            <span
+                class="favorite-count"
+                id="favoriteCount"
+            >
+                0
+            </span>
+        </a>
+
+
+        <a
+            href="cart.html"
+            class="cart-link"
+        >
+            🛒 CART
+
+            <span
+                class="cart-count"
+                id="cartCount"
+            >
+                0
+            </span>
+        </a>
+
+    </div>
+
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open menu"
+    >
+        ☰
+    </button>
+
+</header>
+
+
+<!-- MOBILE MENU -->
+
+<div
+    class="mobile-panel"
+    id="mobilePanel"
+>
+
+    <a href="index.html">
+        HOME
+    </a>
+
+    <a href="menu.html">
+        MENU
+    </a>
+
+    <a href="about.html">
+        ABOUT
+    </a>
+
+    <a href="contact.html">
+        CONTACT
+    </a>
+
+
+    <div class="mobile-actions">
+
+        <a href="favorites.html">
+            ♡ FAVORITES
+
+            <span id="favoriteCount">
+                0
+            </span>
+        </a>
+
+
+        <a href="cart.html">
+            🛒 CART
+
+            <span id="cartCount">
+                0
+            </span>
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="cloud one"></div>
+    <div class="cloud two"></div>
+    <div class="cloud three"></div>
+
+
+    <div class="hero-content">
+
+        <span class="label">
+            FRESH FROM THE OVEN
+        </span>
+
+
+        <h1>
+            Our menu.
+        </h1>
+
+
+        <p>
+            Search, filter, save your favorites
+            and find exactly what you're craving.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- MENU -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <span class="label">
+            FIND YOUR FAVORITE
+        </span>
+
+
+        <h2>
+            Something delicious for every mood.
+        </h2>
+
+
+        <p>
+            Bread, pastries, cakes,
+            desserts and freshly brewed coffee.
+        </p>
+
+    </div>
+
+
+    <!-- SEARCH + CATEGORY FILTER -->
+
+    <div class="menu-tools">
+
+        <input
+            type="text"
+            id="menuSearch"
+            class="search-box"
+            placeholder="Search pastries, cakes, coffee..."
+        >
+
+
+        <div class="filter-row">
+
+            <button
+                class="filter-btn active"
+                data-filter="all"
+            >
+                ALL
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="bread"
+            >
+                BREAD
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="pastries"
+            >
+                PASTRIES
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="cakes"
+            >
+                CAKES
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="desserts"
+            >
+                DESSERTS
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="drinks"
+            >
+                DRINKS
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- MOOD FILTER -->
+
+    <div class="mood-row">
+
+        <button
+            class="mood-btn active"
+            data-mood="all"
+        >
+            ALL MOODS
+        </button>
+
+        <button
+            class="mood-btn"
+            data-mood="sweet"
+        >
+            🍰 SWEET
+        </button>
+
+        <button
+            class="mood-btn"
+            data-mood="buttery"
+        >
+            🥐 BUTTERY
+        </button>
+
+        <button
+            class="mood-btn"
+            data-mood="chocolate"
+        >
+            🍪 CHOCOLATE
+        </button>
+
+        <button
+            class="mood-btn"
+            data-mood="coffee"
+        >
+            ☕ COFFEE
+        </button>
+
+    </div>
+
+
+    <!-- PRODUCTS -->
+
+    <div class="product-grid">
+
+
+        <!-- SOURDOUGH -->
+
+        <div
+            class="product-card menu-product"
+            data-name="Artisan Sourdough"
+            data-category="bread"
+            data-mood="buttery"
+        >
+
+            <span class="badge">
+                Fresh Today
+            </span>
+
+
+            <button
+                class="wish-btn"
+                data-favorite="Artisan Sourdough"
+                onclick="toggleFavorite('Artisan Sourdough', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/artisansourdough.jpg"
+                alt="Artisan Sourdough"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Artisan Sourdough
+                </h3>
+
+
+                <p>
+                    Slow fermented with
+                    a crisp golden crust.
+                </p>
+
+
+                <div class="microcopy">
+                    Try with butter or jam
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $7.00
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Artisan Sourdough',
+                            7,
+                            'images/artisansourdough.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BUTTER CROISSANT -->
+
+        <div
+            class="product-card menu-product"
+            data-name="Butter Croissant"
+            data-category="pastries"
+            data-mood="buttery"
+        >
+
+            <span class="badge">
+                Most Loved
+            </span>
+
+
+            <button
+                class="wish-btn"
+                data-favorite="Butter Croissant"
+                onclick="toggleFavorite('Butter Croissant', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/buttercroissant.jpg"
+                alt="Butter Croissant"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Butter Croissant
+                </h3>
+
+
+                <p>
+                    Golden, flaky and buttery.
+                </p>
+
+
+                <div class="microcopy">
+                    Best with Fresh Brewed Coffee
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $4.50
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Butter Croissant',
+                            4.50,
+                            'images/buttercroissant.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- COOKIE -->
+
+        <div
+            class="product-card menu-product"
+            data-name="Chocolate Chip Cookie"
+            data-category="desserts"
+            data-mood="chocolate"
+        >
+
+            <span class="badge">
+                Fresh Pick
+            </span>
+
+
+            <button
+                class="wish-btn"
+                data-favorite="Chocolate Chip Cookie"
+                onclick="toggleFavorite('Chocolate Chip Cookie', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/chocolatechipcookie.jpg"
+                alt="Chocolate Chip Cookie"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Chocolate Chip Cookie
+                </h3>
+
+
+                <p>
+                    Soft center with
+                    plenty of chocolate.
+                </p>
+
+
+                <div class="microcopy">
+                    Perfect with coffee
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $3.50
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Chocolate Chip Cookie',
+                            3.50,
+                            'images/chocolatechipcookie.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CINNAMON ROLL -->
+
+        <div
+            class="product-card menu-product"
+            data-name="Cinnamon Roll"
+            data-category="pastries"
+            data-mood="sweet"
+        >
+
+            <span class="badge">
+                Customer Pick
+            </span>
+
+
+            <button
+                class="wish-btn"
+                data-favorite="Cinnamon Roll"
+                onclick="toggleFavorite('Cinnamon Roll', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/cinnamonroll.jpg"
+                alt="Cinnamon Roll"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Cinnamon Roll
+                </h3>
+
+
+                <p>
+                    Warm cinnamon
+                    and sweet glaze.
+                </p>
+
+
+                <div class="microcopy">
+                    Best served warm
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $5.00
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Cinnamon Roll',
+                            5,
+                            'images/cinnamonroll.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SIGNATURE CUSTOM CAKE -->
+
+        <div
+            class="product-card menu-product"
+            data-name="Signature Custom Cake"
+            data-category="cakes"
+            data-mood="sweet"
+        >
+
+            <span class="badge">
+                Made to Celebrate
+            </span>
+
+
+            <button
+                class="wish-btn"
+                data-favorite="Signature Custom Cake"
+                onclick="toggleFavorite('Signature Custom Cake', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/signaturecake.jpg"
+                alt="Signature Custom Cake"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Signature Custom Cake
+                </h3>
+
+
+                <p>
+                    Beautiful handmade cake
+                    for special moments.
+                </p>
+
+
+                <div class="microcopy">
+                    Custom message available
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $42.00
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Signature Custom Cake',
+                            42,
+                            'images/signaturecake.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- COFFEE -->
+
+        <div
+            class="product-card menu-product"
+            data-name="Fresh Brewed Coffee"
+            data-category="drinks"
+            data-mood="coffee"
+        >
+
+            <span class="badge">
+                Morning Pick
+            </span>
+
+
+            <button
+                class="wish-btn"
+                data-favorite="Fresh Brewed Coffee"
+                onclick="toggleFavorite('Fresh Brewed Coffee', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/coffee.jpg"
+                alt="Fresh Brewed Coffee"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Fresh Brewed Coffee
+                </h3>
+
+
+                <p>
+                    Smooth, warm and freshly brewed.
+                </p>
+
+
+                <div class="microcopy">
+                    Pairs with almost everything
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $3.50
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Fresh Brewed Coffee',
+                            3.50,
+                            'images/coffee.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BAGUETTE -->
+
+        <div
+            class="product-card menu-product"
+            data-name="Classic Baguette"
+            data-category="bread"
+            data-mood="buttery"
+        >
+
+            <span class="badge">
+                Fresh Today
+            </span>
+
+
+            <button
+                class="wish-btn"
+                data-favorite="Classic Baguette"
+                onclick="toggleFavorite('Classic Baguette', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/classicbaguette.jpg"
+                alt="Classic Baguette"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Classic Baguette
+                </h3>
+
+
+                <p>
+                    Crisp outside
+                    and airy inside.
+                </p>
+
+
+                <div class="microcopy">
+                    Made this morning ♡
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $5.00
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Classic Baguette',
+                            5,
+                            'images/classicbaguette.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BLUEBERRY MUFFIN -->
+
+        <div
+            class="product-card menu-product"
+            data-name="Blueberry Muffin"
+            data-category="pastries"
+            data-mood="sweet"
+        >
+
+            <span class="badge">
+                Sweet Pick
+            </span>
+
+
+            <button
+                class="wish-btn"
+                data-favorite="Blueberry Muffin"
+                onclick="toggleFavorite('Blueberry Muffin', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/blueberrymuffin.jpg"
+                alt="Blueberry Muffin"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    Blueberry Muffin
+                </h3>
+
+
+                <p>
+                    Soft and filled with
+                    juicy blueberries.
+                </p>
+
+
+                <div class="microcopy">
+                    Perfect with morning coffee
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $4.00
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'Blueberry Muffin',
+                            4,
+                            'images/blueberrymuffin.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CHEESECAKE -->
+
+        <div
+            class="product-card menu-product"
+            data-name="New York Cheesecake"
+            data-category="desserts"
+            data-mood="sweet"
+        >
+
+            <span class="badge">
+                Classic
+            </span>
+
+
+            <button
+                class="wish-btn"
+                data-favorite="New York Cheesecake"
+                onclick="toggleFavorite('New York Cheesecake', this)"
+            >
+                ♡
+            </button>
+
+
+            <img
+                src="images/newyorkcheesecake.jpg"
+                alt="New York Cheesecake"
+            >
+
+
+            <div class="product-info">
+
+                <h3>
+                    New York Cheesecake
+                </h3>
+
+
+                <p>
+                    Rich, creamy
+                    and beautifully classic.
+                </p>
+
+
+                <div class="microcopy">
+                    Perfect for slow afternoons
+                </div>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        $7.50
+                    </span>
+
+
+                    <button
+                        class="add-btn"
+                        onclick="addToCart(
+                            'New York Cheesecake',
+                            7.50,
+                            'images/newyorkcheesecake.jpg'
+                        )"
+                    >
+                        ADD TO CART
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- BUILD YOUR BOX -->
+
+<section class="section soft-section reveal">
+
+    <div class="section-title">
+
+        <span class="label">
+            BUILD YOUR BOX
+        </span>
+
+
+        <h2>
+            Pick your perfect bakery box. 🥐
+        </h2>
+
+
+        <p>
+            Choose 4 or 6 treats
+            and build your own little box of happiness.
+        </p>
+
+    </div>
+
+
+    <div class="box-builder">
+
+
+        <div class="form-field">
+
+            <label>
+                BOX SIZE
+            </label>
+
+
+            <select
+                id="boxSize"
+                onchange="changeBoxSize()"
+            >
+
+                <option value="4">
+                    4 treats · $16
+                </option>
+
+                <option value="6">
+                    6 treats · $22
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div
+            class="box-counter"
+            id="boxCounter"
+        >
+            0 / 4 selected
+        </div>
+
+
+        <div class="box-builder-grid">
+
+
+            <!-- 1 -->
+
+            <div
+                class="box-option"
+                onclick="toggleBoxItem(
+                    'Butter Croissant',
+                    'images/buttercroissant.jpg',
+                    4.50,
+                    this
+                )"
+            >
+
+                <img
+                    src="images/buttercroissant.jpg"
+                    alt="Butter Croissant"
+                >
+
+                <strong>
+                    Butter Croissant
+                </strong>
+
+            </div>
+
+
+            <!-- 2 -->
+
+            <div
+                class="box-option"
+                onclick="toggleBoxItem(
+                    'Cinnamon Roll',
+                    'images/cinnamonroll.jpg',
+                    5,
+                    this
+                )"
+            >
+
+                <img
+                    src="images/cinnamonroll.jpg"
+                    alt="Cinnamon Roll"
+                >
+
+                <strong>
+                    Cinnamon Roll
+                </strong>
+
+            </div>
+
+
+            <!-- 3 -->
+
+            <div
+                class="box-option"
+                onclick="toggleBoxItem(
+                    'Chocolate Chip Cookie',
+                    'images/chocolatechipcookie.jpg',
+                    3.50,
+                    this
+                )"
+            >
+
+                <img
+                    src="images/chocolatechipcookie.jpg"
+                    alt="Chocolate Chip Cookie"
+                >
+
+                <strong>
+                    Cookie
+                </strong>
+
+            </div>
+
+
+            <!-- 4 -->
+
+            <div
+                class="box-option"
+                onclick="toggleBoxItem(
+                    'Blueberry Muffin',
+                    'images/blueberrymuffin.jpg',
+                    4,
+                    this
+                )"
+            >
+
+                <img
+                    src="images/blueberrymuffin.jpg"
+                    alt="Blueberry Muffin"
+                >
+
+                <strong>
+                    Blueberry Muffin
+                </strong>
+
+            </div>
+
+
+            <!-- 5 -->
+
+            <div
+                class="box-option"
+                onclick="toggleBoxItem(
+                    'New York Cheesecake',
+                    'images/newyorkcheesecake.jpg',
+                    7.50,
+                    this
+                )"
+            >
+
+                <img
+                    src="images/newyorkcheesecake.jpg"
+                    alt="New York Cheesecake"
+                >
+
+                <strong>
+                    Cheesecake
+                </strong>
+
+            </div>
+
+
+            <!-- 6 -->
+
+            <div
+                class="box-option"
+                onclick="toggleBoxItem(
+                    'Fresh Croissants',
+                    'images/croissants.jpg',
+                    6,
+                    this
+                )"
+            >
+
+                <img
+                    src="images/croissants.jpg"
+                    alt="Fresh Croissants"
+                >
+
+                <strong>
+                    Fresh Croissants
+                </strong>
+
+            </div>
+
+
+        </div>
+
+
+        <button
+            class="form-button"
+            type="button"
+            onclick="addBoxToCart()"
+        >
+            ADD BOX TO CART
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- LIMITED DROP -->
+
+<section class="section reveal">
+
+    <div class="section-title">
+
+        <span class="label">
+            WEEKEND DROP
+        </span>
+
+
+        <h2>
+            Limited. Fresh. Worth it.
+        </h2>
+
+
+        <p>
+            A little something special
+            for the weekend.
+        </p>
+
+    </div>
+
+
+    <div class="limited-drop">
+
+
+        <img
+            src="images/croissants.jpg"
+            alt="Weekend Croissant Box"
+        >
+
+
+        <div>
+
+            <span class="label">
+                LIMITED DROP
+            </span>
+
+
+            <h3>
+                Weekend Croissant Box
+            </h3>
+
+
+            <p
+                style="
+                    color:#76666d;
+                    line-height:1.8;
+                "
+            >
+                A small batch box available
+                only for the weekend.
+            </p>
+
+
+            <div class="countdown">
+
+                <span>
+                    FRI
+                </span>
+
+                <span>
+                    SAT
+                </span>
+
+                <span>
+                    SUN
+                </span>
+
+            </div>
+
+
+            <button
+                class="btn btn-primary"
+                onclick="addToCart(
+                    'Fresh Croissants',
+                    6,
+                    'images/croissants.jpg'
+                )"
+            >
+                ADD TO CART
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GIFT CARDS -->
+
+<section class="section soft-section reveal">
+
+    <div class="section-title">
+
+        <span class="label">
+            SEND SOMETHING SWEET
+        </span>
+
+
+        <h2>
+            Gift Cards 🎁
+        </h2>
+
+
+        <p>
+            A sweet little gift
+            for someone special.
+        </p>
+
+    </div>
+
+
+    <div class="gift-grid">
+
+
+        <div class="gift-card">
+
+            <div class="gift-icon">
+                💌
+            </div>
+
+
+            <h3>
+                $25 Gift Card
+            </h3>
+
+
+            <p>
+                A little bakery treat
+                for someone special.
+            </p>
+
+
+            <button
+                class="small-btn"
+                onclick="addGiftCard(25)"
+            >
+                ADD TO CART
+            </button>
+
+        </div>
+
+
+        <div class="gift-card">
+
+            <div class="gift-icon">
+                🎀
+            </div>
+
+
+            <h3>
+                $50 Gift Card
+            </h3>
+
+
+            <p>
+                Perfect for brunch lovers
+                and pastry people.
+            </p>
+
+
+            <button
+                class="small-btn"
+                onclick="addGiftCard(50)"
+            >
+                ADD TO CART
+            </button>
+
+        </div>
+
+
+        <div class="gift-card">
+
+            <div class="gift-icon">
+                ✨
+            </div>
+
+
+            <h3>
+                $100 Gift Card
+            </h3>
+
+
+            <p>
+                For celebrations,
+                cakes and many sweet mornings.
+            </p>
+
+
+            <button
+                class="small-btn"
+                onclick="addGiftCard(100)"
+            >
+                ADD TO CART
+            </button>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- LOYALTY -->
+
+<section class="section reveal">
+
+    <div class="section-title">
+
+        <span class="label">
+            COLLECT CRUMBS, EARN TREATS
+        </span>
+
+
+        <h2>
+            Bakery Loyalty ♡
+        </h2>
+
+
+        <p>
+            Every sweet order gets you
+            a little closer to your next treat.
+        </p>
+
+    </div>
+
+
+    <div class="loyalty-grid">
+
+
+        <div class="loyalty-card">
+
+            <div class="loyalty-icon">
+                🥐
+            </div>
+
+
+            <h3>
+                Your Points
+            </h3>
+
+
+            <p>
+                You currently have
+
+                <strong data-loyalty>
+                    120
+                </strong>
+
+                points.
+            </p>
+
+        </div>
+
+
+        <div class="loyalty-card">
+
+            <div class="loyalty-icon">
+                ⭐
+            </div>
+
+
+            <h3>
+                Earn
+            </h3>
+
+
+            <p>
+                Earn points when you
+                add treats to your cart.
+            </p>
+
+        </div>
+
+
+        <div class="loyalty-card">
+
+            <div class="loyalty-icon">
+                🎁
+            </div>
+
+
+            <h3>
+                Rewards
+            </h3>
+
+
+            <p>
+                Save points for
+                free treats and special drops.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter reveal">
+
+    <span class="label">
+        STAY IN THE LOOP
+    </span>
+
+
+    <h2>
+        Sweet things are coming. 💌
+    </h2>
+
+
+    <p>
+        New pastries,
+        seasonal treats and bakery news —
+        straight to your inbox.
+    </p>
+
+
+    <form class="newsletter-form">
+
+        <input
+            type="email"
+            placeholder="Your email address"
+            required
+        >
+
+
+        <button type="submit">
+            SUBSCRIBE
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-logo">
+        AMERICAN BAKERY
+    </div>
+
+
+    <p>
+        BAKED FRESH WITH LOVE · EST. 2026
+    </p>
+
+</footer>
+
+
+<!-- FLOATING CART -->
+
+<a
+    class="sticky-cart"
+    href="cart.html"
+>
+    🛒
+
+    <span id="cartCount">
+        0
+    </span>
+</a>
+
+
+<!-- BACK TO TOP -->
+
+<button
+    class="back-top"
+    id="backTop"
+>
+    ↑
+</button>
+
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>
